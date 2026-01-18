@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rose & Glow Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Background blobs -->
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <a class="brand" href="#top">
+      <span class="brandMark" aria-hidden="true"></span>
+      <span class="brandText">Rose &amp; Glow</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      
+    </nav>
+
+    <div class="headerActions">
+      <button class="chip" id="themeToggle" type="button" aria-label="Toggle theme">✨</button>
+      <button class="btn btnPrimary openBooking" data-service="Signature Glow" type="button">Book</button>
+      <button class="burger" id="burger" type="button" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobileMenu" id="mobileMenu" aria-hidden="true">
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="#master">Master board</a>
+    <button class="btn btnPrimary openBooking" data-service="Signature Glow" type="button">Book</button>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="section hero">
+      <div class="heroLeft reveal">
+        <p class="pill">✨ Soft glam • clean details • calm vibe</p>
+
+        <h1 class="heroTitle">
+          Your <span class="grad">glow-up</span> appointment,<br />
+          but make it peaceful.
+        </h1>
+
+        <p class="heroSub">
+          Rose &amp; Glow is a boutique beauty studio for hair, nails, brows and makeup.
+          Minimal, elegant results — with maximum comfort.
+        </p>
+
+        <div class="heroBtns">
+          <button class="btn btnPrimary openBooking" data-service="Signature Glow" type="button">
+            Book an appointment
+          </button>
+          <a class="btn btnGhost" href="#services">Explore services</a>
+        </div>
+
+        <div class="heroStats">
+          <div class="stat">
+            <div class="statNum" data-count="2400">0</div>
+            <div class="statLbl">clients served</div>
+          </div>
+          <div class="stat">
+            <div class="statNum" data-count="4.9">0</div>
+            <div class="statLbl">average rating</div>
+          </div>
+          <div class="stat">
+            <div class="statNum" data-count="8">0</div>
+            <div class="statLbl">years of care</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="heroRight reveal">
+        <div class="heroCard" id="tiltCard">
+          <div class="heroCardTop">
+            <span class="tagPink">Today</span>
+            <span class="miniMuted">Limited slots available</span>
+          </div>
+
+          <div class="heroMock">
+            <div class="tinyCaps">Recommended</div>
+            <div class="bigText">Blowout + Brows</div>
+
+            <p class="muted" style="margin:10px 0 14px; font-weight:900;">
+              A quick glow-up designed for busy days: smooth hair, defined brows, calm atmosphere.
+            </p>
+
+            <div class="mockGrid">
+              <div class="mockTile"></div>
+              <div class="mockTile"></div>
+              <div class="mockTile"></div>
+              <div class="mockTile"></div>
+            </div>
+          </div>
+
+          <div class="heroCardBottom">
+            <div>
+              <div class="tinyCaps">Signature</div>
+              <div class="bigText">Glow Package</div>
+            </div>
+
+            <button class="btn btnMini btnPrimary openBooking" data-service="Blowout + Brows" type="button">
+              Choose
+            </button>
+          </div>
+        </div>
+
+        <div class="floating">
+          <span class="spark" aria-hidden="true">✦</span>
+          Same-day touch-ups available
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="sectionHead reveal">
+        <h2>Services</h2>
+        <p class="muted">Choose a category, then click a service to book.</p>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Service categories">
+        <button class="filter isActive" data-filter="all" type="button">All</button>
+        <button class="filter" data-filter="hair" type="button">Hair</button>
+        <button class="filter" data-filter="nails" type="button">Nails</button>
+        <button class="filter" data-filter="brows" type="button">Brows</button>
+        <button class="filter" data-filter="makeup" type="button">Makeup</button>
+      </div>
+
+      <div class="grid services">
+        <article class="card service reveal" data-cat="hair" data-service="Signature Blowout" data-price="25">
+          <div class="icon">💇‍♀️</div>
+          <h3>Signature Blowout</h3>
+          <p class="muted">Smooth, glossy, lasts days.</p>
+          <div class="meta">
+            <span class="pillMini">Hair</span>
+            <span class="price">$25+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="hair" data-service="Color Refresh" data-price="60">
+          <div class="icon">🎨</div>
+          <h3>Color Refresh</h3>
+          <p class="muted">Toner + shine treatment.</p>
+          <div class="meta">
+            <span class="pillMini">Hair</span>
+            <span class="price">$60+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="nails" data-service="Gel Manicure" data-price="30">
+          <div class="icon">💅</div>
+          <h3>Gel Manicure</h3>
+          <p class="muted">Clean cuticles, perfect shape.</p>
+          <div class="meta">
+            <span class="pillMini">Nails</span>
+            <span class="price">$30+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="nails" data-service="Nail Art Mini" data-price="15">
+          <div class="icon">🧁</div>
+          <h3>Nail Art Mini</h3>
+          <p class="muted">2–4 accent nails. Cute.</p>
+          <div class="meta">
+            <span class="pillMini">Nails</span>
+            <span class="price">$15+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="brows" data-service="Brow Shaping" data-price="18">
+          <div class="icon">🪄</div>
+          <h3>Brow Shaping</h3>
+          <p class="muted">Natural, lifted, balanced.</p>
+          <div class="meta">
+            <span class="pillMini">Brows</span>
+            <span class="price">$18+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="brows" data-service="Brow Lamination" data-price="45">
+          <div class="icon">🧴</div>
+          <h3>Brow Lamination</h3>
+          <p class="muted">Fluffy, clean “model brow”.</p>
+          <div class="meta">
+            <span class="pillMini">Brows</span>
+            <span class="price">$45+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="makeup" data-service="Soft Glam" data-price="55">
+          <div class="icon">✨</div>
+          <h3>Soft Glam</h3>
+          <p class="muted">Camera-ready, not cakey.</p>
+          <div class="meta">
+            <span class="pillMini">Makeup</span>
+            <span class="price">$55+</span>
+          </div>
+        </article>
+
+        <article class="card service reveal" data-cat="makeup" data-service="Event Glam" data-price="75">
+          <div class="icon">💫</div>
+          <h3>Event Glam</h3>
+          <p class="muted">Bold eyes, long wear.</p>
+          <div class="meta">
+            <span class="pillMini">Makeup</span>
+            <span class="price">$75+</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section" id="pricing">
+      <div class="sectionHead reveal">
+        <h2>Pricing</h2>
+        <p class="muted">Simple packages, clean results.</p>
+      </div>
+
+      <div class="grid pricing">
+        <div class="card priceCard reveal">
+          <div class="badge">Starter</div>
+          <h3>Quick Refresh</h3>
+          <div class="bigPrice">$39</div>
+          <p class="muted">A fast, polished look.</p>
+          <button class="btn btnPrimary openBooking" data-service="Signature Glow" type="button">Choose</button>
+        </div>
+
+        <div class="card priceCard featured reveal">
+          <div class="badge">Most popular</div>
+          <h3>Signature Glow</h3>
+          <div class="bigPrice">$69</div>
+          <p class="muted">Hair + brows + calming finish.</p>
+          <button class="btn btnPrimary openBooking" data-service="Signature Glow" type="button">Choose</button>
+        </div>
+
+        <div class="card priceCard reveal">
+          <div class="badge">Event</div>
+          <h3>Full Glam</h3>
+          <div class="bigPrice">$99</div>
+          <p class="muted">Long-wear makeup + extras.</p>
+          <button class="btn btnPrimary openBooking" data-service="Full Glam" type="button">Choose</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+   <section class="section" id="reviews">
+  <div class="sectionHead reveal">
+    <h2>Reviews</h2>
+    <p class="muted">Client experiences from recent appointments.</p>
+  </div>
+
+  <div class="reviewWrap reveal">
+    <button class="iconBtn" id="prevReview" type="button" aria-label="Previous review">‹</button>
+
+    <div class="reviewCard" aria-live="polite">
+      <div class="stars" id="stars">★★★★★</div>
+      <p class="reviewText" id="reviewText"></p>
+
+      <div class="reviewMeta">
+        <span class="reviewName" id="reviewName"></span>
+        <span class="muted" id="reviewRole"></span>
+      </div>
+    </div>
+
+    <button class="iconBtn" id="nextReview" type="button" aria-label="Next review">›</button>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="sectionHead reveal">
+        <h2>Contact</h2>
+        <p class="muted">Send a message or book instantly.</p>
+      </div>
+
+      <div class="contactGrid">
+        <div class="card reveal">
+          <h3>Studio info</h3>
+          <p class="muted">Mon–Sat 10:00–19:00</p>
+          <p class="muted">📍 Yerevan</p>
+          <p class="muted">📞 +374 44 778 910</p>
+          <p class="muted">✉️ roseglow@mail.ru</p>
+        </div>
+
+        <form class="card reveal" id="contactForm">
+          <h3>Message</h3>
+          <label class="field">
+            <span>Name</span>
+            <input name="name" placeholder="Your name" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Tell us what you want…" required></textarea>
+          </label>
+          <button class="btn btnPrimary" type="submit">Send</button>
+          <p class="hint muted" id="contactHint"></p>
+        </form>
+      </div>
+    </section>
+
+    
+
+    <footer class="footer">
+      <p class="muted">© <span id="year"></span> Rose &amp; Glow Studio</p>
+      <a class="toTop" href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <!-- BOOKING MODAL -->
+  <div class="modalOverlay" id="modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modalHead">
+        <h3 id="modalTitle">Book an appointment</h3>
+        <button class="chip" id="closeModal" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <form id="bookingForm" class="modalBody">
+        <label class="field">
+          <span>Service</span>
+          <select name="service" id="serviceSelect" required>
+            <option value="">Choose…</option>
+            <option>Signature Blowout</option>
+            <option>Color Refresh</option>
+            <option>Gel Manicure</option>
+            <option>Nail Art Mini</option>
+            <option>Brow Shaping</option>
+            <option>Brow Lamination</option>
+            <option>Soft Glam</option>
+            <option>Event Glam</option>
+            <option>Quick Refresh</option>
+            <option>Signature Glow</option>
+            <option>Full Glam</option>
+            <option>Blowout + Brows</option>
+          </select>
+        </label>
+
+        <div class="twoCols">
+          <label class="field">
+            <span>Date</span>
+            <input name="date" id="dateInput" type="date" required />
+          </label>
+          <label class="field">
+            <span>Time</span>
+            <input name="time" type="time" required />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Your name</span>
+          <input name="client" placeholder="Your name" required />
+        </label>
+
+        <label class="field">
+          <span>Phone</span>
+          <input name="phone" placeholder="+374…" required />
+        </label>
+
+        <label class="field">
+          <span>Notify masters (demo)</span>
+          <select name="notify" id="notifySelect">
+            <option value="demo">Save to Master board</option>
+            <option value="email">Open email notification</option>
+            <option value="whatsapp">Open WhatsApp message</option>
+          </select>
+        </label>
+
+        <button class="btn btnPrimary" type="submit">Confirm booking</button>
+        <p class="hint muted" id="bookingHint"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
